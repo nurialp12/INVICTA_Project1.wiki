@@ -6,6 +6,9 @@ This project is about creating a tribute to the game _**Fatal Fury**_, by recrea
 
 #### Involved in the developement:
 _Tomás Carreras_
+
 _Enric-Guillem Durán_
+
 _Núria Lamonja_
+
 _Alex López_
