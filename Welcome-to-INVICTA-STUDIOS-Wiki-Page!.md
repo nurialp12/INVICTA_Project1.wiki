@@ -12,3 +12,5 @@ _Enric-Guillem Durán_
 _Núria Lamonja_
 
 _Alex López_
+
+[Credits](https://github.com/nurialp12/INVICTA_Project1/wiki/Credits)
