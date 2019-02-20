@@ -13,4 +13,4 @@ _Núria Lamonja_
 
 _Alex López_
 
-[Credits](https://github.com/nurialp12/INVICTA_Project1/wiki/Credits)
+[License](https://github.com/nurialp12/INVICTA_Project1/wiki/Credits)
