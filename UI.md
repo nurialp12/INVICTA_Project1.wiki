@@ -28,3 +28,6 @@ Then we have the fight itself.
 
 ### In game:
 # FOTO IN GAME EDITADA
+
+
+[Go back to the Home page.](https://github.com/nurialp12/INVICTA_Project1/wiki)
