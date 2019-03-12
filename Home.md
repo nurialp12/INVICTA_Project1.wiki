@@ -25,17 +25,20 @@ Fatal Fury is a fighting game series developed by SNK for the Neo Geo system whi
 
 
 # Index
-1. General analysis **_links_**
 
-2. Design **_links_**
 
-3. UI **_links_**
+[1. General analysis ](https://github.com/nurialp12/INVICTA_Project1/wiki/General-Analysis)
 
-4. Audio **_links_**
+[2. Design ](https://github.com/nurialp12/INVICTA_Project1/wiki/Design)
 
-5. Art **_links_**
+[3. UI ](https://github.com/nurialp12/INVICTA_Project1/wiki/UI)
 
-6. External links and license **_links_**
+[4. Audio ](https://github.com/nurialp12/INVICTA_Project1/wiki/Audio)
+
+[5. Art ](https://github.com/nurialp12/INVICTA_Project1/wiki/Art)
+
+[6. External links and license ](https://github.com/nurialp12/INVICTA_Project1/wiki/External-Links-and-License)
+
 
 
 
