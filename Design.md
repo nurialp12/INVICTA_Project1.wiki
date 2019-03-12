@@ -53,16 +53,43 @@ There aren’t any power-ups or items in this game and the difficulty cannot be 
 
 To play the game you can choose between 3 characters to play with: Terry Bogard, Andy Bogard and Joe Higashi.
 
-
+# Player select photo
 _Player select, where you can choose between the 3 characters mentioned above._
 
+# QUADRE CHAMPIONS CAPTURA PANTALLA
+
+The player has to play against 7 enemies before playing against the boss. You can also earn bonus points in a round where you have to kick car tires.
+
+# QUADRE ENEMICS CAPTURA PANTALLA
+
+# QUADRE BOSS CAPTURA PANTALLA
+
+
 ## Gameplay
+
+Fatal Fury came out around the same time as Street Fighter II, but instead of focusing on combos, it placed more emphasis on the storytelling and the timing of the special moves.
+
+The rules of the game are quite easy: you have to win, either against the computer or against another player, 2 out of 3 rounds to move to the next opponent. If the player loses against the computer, he has to rematch the opponent. Both fighters start with a full-health bar and the first one to get the other’s to zero, wins the round.
+
+The player has to either attack their opponent or block the opponent’s attacks. To attack, they have to press any buttons. However, if they are in a crouching position or they are jumping in the air, they have to also move the joystick downwards or upwards (in both cases including the diagonals), respectively. To block, we should differentiate between crouching, straight and air attacks. In the three cases, the motion with the joystick has to be done when attacked, otherwise the character will move backwards.
+
+To block these two last ones, you only have to move the joystick horizontally, while to block 
 
 
 
 ### Gameplay: Controls
 
+First we are going to describe the hardware’s input (control panel of the Neo Geo Arcade) used to play with:
 
+# Control panel of the Neo Geo Arcade
+
+You have two different control panels, so two people can play at the same time against each other or one player can compete against the computer. Each control panel has a 8-way joystick and 4 buttons: A - red, B - yellow, C - green and D - blue. In addition, you have buttons to select the mode and do other actions outside of the game, but we are going to focus on the control panel.
+
+The joystick works as follows:
+
+# JOYSTICK CONTROLS IMAGE
+
+### Gameplay: Combos
 
 
 
