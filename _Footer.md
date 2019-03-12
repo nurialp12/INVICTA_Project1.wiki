@@ -1,0 +1,1 @@
+All rights reserved to the developers and publishers of the original release.
