@@ -4,7 +4,7 @@
 
 ### * Workflow of Menus
 ### * InGame UI
-### * UI spritesheets
+### * UI 
 
 ## Worflow of Menus
 
