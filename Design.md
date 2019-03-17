@@ -36,15 +36,11 @@ Fatal Fury → There is a fighting tournament and the main characters’ goal is
 
 Fatal Fury 2 → This time the tournament is held worldwide and a mysterious fighter (Wolfang Krauser) is looking for the one who defeated Geese.
 
-Fatal Fury Special → The goal is to obtain “The Jin Scrolls”, which have to be collected by the mightiest warrior
+Fatal Fury Special → The goal is to obtain “The Jin Scrolls”, which have to be collected by the mightiest warrior.
 
-Fatal Fury 3: Road to the Final Victory → 
+Fatal Fury 3: Road to the Final Victory → There is a rumor about Geese still being alive and that he is looking for venjance against Terry.
 
-Real Bout Fatal Fury → 
-
-Real Bout Fatal Fury Special → 
-
-Real Bout Fatal Fury 2: The Newcomers → 
+Real Bout Fatal Fury, Real Bout Fatal Fury Special, Real Bout Fatal Fury 2: The Newcomers → They are the remakes of the originals, but now Geese has the scrolls
 
 Garou: Mark of the Wolves → This last game is set in the future and the main character is Rock Howard, adopted son of Terry and biological son of Geese, who enters the renewed tournament and finds his past.
 
