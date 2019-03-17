@@ -97,13 +97,13 @@ You can see the spritesheet here.
 
 ## Sprites
 
-* ![Main Characters](INVICTA_Project1/Resources/Sprites/Main Characters/)
+* [Main Characters](INVICTA_Project1/Resources/Sprites/Main Characters/)
 
-* ![Enemies](INVICTA_Project1/Resources/Sprites/Enemies/)
+* [Enemies](INVICTA_Project1/Resources/Sprites/Enemies/)
 
-* ![Backgrounds](INVICTA_Project1/Resources/Sprites/Backgrounds/)
+* [Backgrounds](INVICTA_Project1/Resources/Sprites/Backgrounds/)
 
-* ![UI](INVICTA_Project1/Resources/Sprites/UI/)
+* [UI](INVICTA_Project1/Resources/Sprites/UI/)
 
 
 
