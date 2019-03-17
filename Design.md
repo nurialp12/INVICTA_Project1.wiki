@@ -1,12 +1,14 @@
 # Page Content
 
-Narrative Structure
+[Narrative Structure](https://github.com/nurialp12/INVICTA_Project1/wiki/Design#narrative-structure)
 
-The saga
+[The saga](https://github.com/nurialp12/INVICTA_Project1/wiki/Design#the-saga)
 
-Analysis of each levels
+[Analysis of each levels](https://github.com/nurialp12/INVICTA_Project1/wiki/Design#analysis-of-each-levels)
 
-Gameplay
+[Gameplay](https://github.com/nurialp12/INVICTA_Project1/wiki/Design#gameplay)
++ [Gameplay: Controls](https://github.com/nurialp12/INVICTA_Project1/wiki/Design#gameplay-controls)
++ [Gameplay: Combos](https://github.com/nurialp12/INVICTA_Project1/wiki/Design#gameplay-combos)
 
 
 
