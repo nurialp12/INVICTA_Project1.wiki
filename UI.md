@@ -8,8 +8,10 @@
 
 ## Worflow of Menus
 
-Upon entering the game, the first thing you see is the NEO-GEO logo and the model of the machine playing it opening the Intro video, which will be played on a loop until a coin is inserted.
+Upon entering the game, the first thing you see is the NEO-GEO logo and the model of the machine playing it opening the Intro video, which will be played on a loop until a coin is inserted. You can go to the video by clicking on the Image
+bellow:
 
+jic: https://www.youtube.com/watch?v=EdcM2x3tSDQ&t=64s
 
 ![fatfury1000](https://user-images.githubusercontent.com/45202069/54484096-8f9c7800-485f-11e9-8f2b-fe27ca40c53e.png)
 
@@ -24,112 +26,98 @@ The rest of the video consists of a short animation before the Main Menu, follow
 
 When you enter a coin you can see the Main Menu and right after that, the controls:
 
+![fatfury1011](https://user-images.githubusercontent.com/45202069/54489539-a10c7100-48ad-11e9-9427-9598a0768dd1.png)
 
 
 How to play:
 
-*Foto*
+![fatfury1025](https://user-images.githubusercontent.com/45202069/54489548-b7b2c800-48ad-11e9-841f-c1cc011fa024.png)
 
 Then you have 5 seconds to choose a fighter:
 
-*Foto*
+![fatfury1036](https://user-images.githubusercontent.com/45202069/54489558-cb5e2e80-48ad-11e9-8d98-e2ac75f083b6.png)
 
 And after that, 5 more seconds to select the first stage:
 
-*Foto*
+![fatfury1036](https://user-images.githubusercontent.com/45202069/54489563-dadd7780-48ad-11e9-8bbb-8000504f96b2.png)
 
 And finally, before the combat itself, we see a presentation of the fighters:
 
-*Foto*
+![fatfury1058](https://user-images.githubusercontent.com/45202069/54489576-f2b4fb80-48ad-11e9-9387-eb71c0aeda01.png)
 
 Then we have the fight itself:
 
-*Foto*
+![fatfury1068](https://user-images.githubusercontent.com/45202069/54489583-ffd1ea80-48ad-11e9-94ff-a7c020ebd114.png)
 
 If you loose a screen will apear:
 
-*Foto*
+![Defeat](https://user-images.githubusercontent.com/45202069/54489660-f1d09980-48ae-11e9-8141-238924c500f2.png)
 
-Then you will have ten seconds to enter another credit and try again:
+Then you will have ten seconds to enter another credit totry again:
 
-*Foto*
+![Continue](https://user-images.githubusercontent.com/45202069/54489810-a4edc280-48b0-11e9-8a23-4770d20db28c.png)
 
 If you don't enter any additional credit, it's game over:
 
-*Foto*
+![Game Over you lost](https://user-images.githubusercontent.com/45202069/54489892-715f6800-48b1-11e9-94d1-f859dc58a031.png)
 
 Then you will be redirected to the main menu.
 If you win, however, a different screen will appear:
 
-*Foto*
+![fatfury1097](https://user-images.githubusercontent.com/45202069/54489904-876d2880-48b1-11e9-8e0d-8c597f2fa0a9.png)
 
-Then you can see what Geese Howard's reaction:
+Then you can see Geese Howard's reaction:
 
-*Foto*
+![fatfury1103](https://user-images.githubusercontent.com/45202069/54489930-b4b9d680-48b1-11e9-9874-f92f9c4f0743.png)
 
-If you win 2 games in a row, you gain acces to a bonus round which consists of an arm wrestle:
+Every 2 victories in a row, you gain acces to a bonus round which consists of an arm wrestle:
 
-*Foto*
+![fatfury1168](https://user-images.githubusercontent.com/45202069/54490073-10389400-48b3-11e9-950a-14ef305452f1.png)
 
 After this round you are given a tip, for example, a combo:
 
-*Foto*
-
-After four victories there's another bonus round:
-
-*Foto*
-
-Followed by another tip:
- 
-*Foto*
-
-After six rounds, you go to the third and last bonus round:
-
-*Foto*
-
-And the third and last tip:
- 
-*Foto*
+![fatfury1187](https://user-images.githubusercontent.com/45202069/54490108-50981200-48b3-11e9-9adc-9d34d24bdd05.png)
 
 If you beat the seventh round, a celebration will start:
 
-*Foto*
+![fatfury1457](https://user-images.githubusercontent.com/45202069/54490159-c8fed300-48b3-11e9-920f-0d70ca373f70.png)
 
 Right after that, however, you get abducted:
 
-*Fotos*
+![fatfury1463](https://user-images.githubusercontent.com/45202069/54490163-d320d180-48b3-11e9-8a5d-9beff870fe81.png) ![fatfury1469](https://user-images.githubusercontent.com/45202069/54490167-d6b45880-48b3-11e9-83a0-9d9aa89e2190.png) ![fatfury1476](https://user-images.githubusercontent.com/45202069/54490257-9d301d00-48b4-11e9-8d52-84d732da30a9.png)
+
 
 Then you face Geese himself:
 
-*Foto*
+![fatfury1482](https://user-images.githubusercontent.com/45202069/54490272-b638ce00-48b4-11e9-855b-93e50bbce9c9.png)
 
 If you win, a cinematic will play of Geese falling from the window:
 
-*Foto*
+![fatfury1503](https://user-images.githubusercontent.com/45202069/54490281-cc468e80-48b4-11e9-8ae2-56a3221c7d1d.png)
 
 After that, there's a closing cinematic:
 
-*Foto*
+![fatfury1511](https://user-images.githubusercontent.com/45202069/54490307-fa2bd300-48b4-11e9-99c4-0ad0ec59a425.png)
 
 Followed by the credits:
 
-*Foto*
+![fatfury1514](https://user-images.githubusercontent.com/45202069/54490316-06b02b80-48b5-11e9-8a33-bd668a00f826.png)
 
 After the credits you see a succession of all the characters in the game:
 
-*Foto*
+![fatfury1579](https://user-images.githubusercontent.com/45202069/54490414-f0569f80-48b5-11e9-8c1a-3da03eb9d877.png)
 
 Then there's a fade out of the Fatal Fury logo:
 
-*Fotos*
+![fatfury1665](https://user-images.githubusercontent.com/45202069/54490424-fcdaf800-48b5-11e9-81e8-edafa9922c03.png) ![fatfury1666](https://user-images.githubusercontent.com/45202069/54490426-ff3d5200-48b5-11e9-9690-e31392269eb9.png)
 
-Finally you see the rankings of the Top Scores:
+Finally, you see the rankings of the Top Scores:
 
-*Fotos*
+![fatfury1667](https://user-images.githubusercontent.com/45202069/54490441-15e3a900-48b6-11e9-865f-6602263c3793.png)
 
 And then, Game Over:
 
-*Foto*
+![fatfury1672](https://user-images.githubusercontent.com/45202069/54490445-19773000-48b6-11e9-82f9-5c4617cd212c.png)
 
 
 ## In game:
