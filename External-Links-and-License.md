@@ -93,7 +93,7 @@ _Our own screenshots._
 
 ### _Art_
 
-
+[Concept Art](http://kobayashisdomain.blogspot.com/2016/04/el-arte-de-fatal-fury-1991-shinkiro.html)
 
 
 
