@@ -10,15 +10,21 @@
 
 Upon entering the game, the first thing you see is the NEO-GEO logo and the model of the machine playing it opening the Intro video, which will be played on a loop until a coin is inserted.
 
+
 ![fatfury1000](https://user-images.githubusercontent.com/45202069/54484096-8f9c7800-485f-11e9-8f2b-fe27ca40c53e.png)
 
 
-The video consists of the Main Menu followed by a brief demonstration of the gameplay and the Top Scores.
-When you enter a coin you can see the Main Menu and right after that a revision of the controls.
+The rest of the video consists of a short animation before the Main Menu, followed by a brief demonstration of the gameplay and the Top Scores:
 
-Main Menu:
+![fatfury1010](https://user-images.githubusercontent.com/45202069/54488173-f9884200-489e-11e9-8739-df94ef6280ad.png)
+![fatfury1013](https://user-images.githubusercontent.com/45202069/54488182-2fc5c180-489f-11e9-9c66-60faa1cd3e6b.png)
 
-*Foto*
+![Top Scores](https://user-images.githubusercontent.com/45202069/54488532-0d35a780-48a3-11e9-8ece-608ed62634f9.png)
+
+
+When you enter a coin you can see the Main Menu and right after that, the controls:
+
+
 
 How to play:
 
