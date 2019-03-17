@@ -1,8 +1,12 @@
 # Page content
 
 [Workflow of Menus](https://github.com/nurialp12/INVICTA_Project1/wiki/UI#worflow-of-menus)
+
 [InGame](https://github.com/nurialp12/INVICTA_Project1/wiki/UI#in-game)
-[UI Sprites]()
+
+[UI Sprites](https://github.com/nurialp12/INVICTA_Project1/wiki/UI#ui-sprites)
+
+
 
 ## Worflow of Menus
 
