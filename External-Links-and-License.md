@@ -1,3 +1,18 @@
+# Page Content
+
+
+[License](https://github.com/nurialp12/INVICTA_Project1/wiki/External-Links-and-License#license)
+
+[External Links](https://github.com/nurialp12/INVICTA_Project1/wiki/External-Links-and-License#external-links)
+
++ [Collaborators](https://github.com/nurialp12/INVICTA_Project1/wiki/External-Links-and-License#collaborators)
+
++ [Pictures](https://github.com/nurialp12/INVICTA_Project1/wiki/External-Links-and-License#pictures)
+
++ [Information](https://github.com/nurialp12/INVICTA_Project1/wiki/External-Links-and-License#information)
+
+
+
 # License
 
 All rights reserved to the developers and publishers of the original release.
