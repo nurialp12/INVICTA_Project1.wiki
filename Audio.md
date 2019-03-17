@@ -9,31 +9,31 @@
 
 | Level | Music | Image of when it starts |
 |:---:|:---:|:---:|
-| Title Menu | Garou Densetsu Title |  |
-| Player select | Two Heads are Better than one |  |
-| Battle Start | Fight! |  |
-| Theme of DUCK KING | The Rampage Man of Downtown |  |
-| Theme of RICHARD MEYER | Haremar Religion Capoeira Faction - Song of the fight (Believer will be saved) |  |
-| Theme of MICHAEL MAX | The Ocean Knows |  |
-| Theme of TUNG FU RUE | Four Thousand Years of Chinese History |  |
-| Battle results | Results are Everything |  |
-| Middle demo | Suspicious Guy |  |
-| Theme of HWA JAI | The King Cobra is Coming |  |
-| Theme of RAIDEN | Brave Raiden |  |
-| Bonus Game Start | Let’s Begin |  |
-| Bonus Game Main Background Music | Keep Going Until the Ends of Hell |  |
-| Bonus Game Victory | You Are Great! |  |
-| Bonus Game Defeat | Sometimes Defeat Means Victory |  |
-| Theme of BILLY KANE | Hit by a Stick If You Walk Along the Bridge |  |
-| GEESE's Subordinate Person Demo | Kidnapping |  |
-| GEESE Appearance Demo | The Melancholy of Awakening |  |
-| Theme of GEESE HOWARD | Kiss for GEESE |  |
-| 2P Battle Background Music | Just a Little Smart Fighting Fellow |  |
-| Victory Demo | In the Shadows of Victory |  |
-| Ending | If You Gaze at Reality |  |
-| Continue | I Have Persistent Spirit |  |
-| Game Over | Beyond the Despair |  |
-| Battle Records Display | Name Your Name |  |
+| Title Menu | Garou Densetsu Title | ![1](https://user-images.githubusercontent.com/45202050/54495370-8a810c80-48e3-11e9-9c47-07efa007d878.PNG) |
+| Player select | Two Heads are Better than one | ![2](https://user-images.githubusercontent.com/45202050/54495371-8a810c80-48e3-11e9-9cdf-b224859b1dc4.gif) |
+| Battle Start | Fight! | ![3](https://user-images.githubusercontent.com/45202050/54495372-8a810c80-48e3-11e9-98c0-52d66fa6f53a.PNG) |
+| Theme of DUCK KING | The Rampage Man of Downtown | ![4](https://user-images.githubusercontent.com/45202050/54495374-8a810c80-48e3-11e9-890a-82fb0b21b161.png) |
+| Theme of RICHARD MEYER | Haremar Religion Capoeira Faction - Song of the fight (Believer will be saved) | ![5](https://user-images.githubusercontent.com/45202050/54495375-8b19a300-48e3-11e9-9ded-9cc60f5b5386.jpg) |
+| Theme of MICHAEL MAX | The Ocean Knows | ![6](https://user-images.githubusercontent.com/45202050/54495376-8b19a300-48e3-11e9-9274-bc366ae0c451.PNG) |
+| Theme of TUNG FU RUE | Four Thousand Years of Chinese History | ![7](https://user-images.githubusercontent.com/45202050/54495377-8b19a300-48e3-11e9-8c83-1260375f9353.jpg) |
+| Battle results | Results are Everything | ![8](https://user-images.githubusercontent.com/45202050/54495378-8bb23980-48e3-11e9-9e8c-58f80ab3698c.jpg) |
+| Middle demo | Suspicious Guy | ![9](https://user-images.githubusercontent.com/45202050/54495379-8c4ad000-48e3-11e9-9c8a-5884e65767f0.PNG) |
+| Theme of HWA JAI | The King Cobra is Coming | ![10](https://user-images.githubusercontent.com/45202050/54495380-8c4ad000-48e3-11e9-9fd7-9504cea95218.PNG) |
+| Theme of RAIDEN | Brave Raiden | ![11](https://user-images.githubusercontent.com/45202050/54495381-8c4ad000-48e3-11e9-912f-f14c1c267d00.png) |
+| Bonus Game Start | Let’s Begin | ![12](https://user-images.githubusercontent.com/45202050/54495382-8c4ad000-48e3-11e9-94c6-74f82ca01e90.PNG) |
+| Bonus Game Main Background Music | Keep Going Until the Ends of Hell | ![13](https://user-images.githubusercontent.com/45202050/54495383-8ce36680-48e3-11e9-8e20-02d66ca59b8e.jpg) |
+| Bonus Game Victory | You Are Great! | ![14](https://user-images.githubusercontent.com/45202050/54495384-8ce36680-48e3-11e9-872b-389c0c6a6fea.PNG) |
+| Bonus Game Defeat | Sometimes Defeat Means Victory | ![15](https://user-images.githubusercontent.com/45202050/54495386-8d7bfd00-48e3-11e9-9578-e2d2a4f7fdf3.png) |
+| Theme of BILLY KANE | Hit by a Stick If You Walk Along the Bridge | ![16](https://user-images.githubusercontent.com/45202050/54495387-8e149380-48e3-11e9-9631-52353acca9b7.png) |
+| GEESE's Subordinate Person Demo | Kidnapping | ![17](https://user-images.githubusercontent.com/45202050/54495388-8e149380-48e3-11e9-8a37-62e459997a63.PNG) |
+| GEESE Appearance Demo | The Melancholy of Awakening | ![18](https://user-images.githubusercontent.com/45202050/54495389-8e149380-48e3-11e9-8c26-68fab40837b6.jpg) |
+| Theme of GEESE HOWARD | Kiss for GEESE | ![19](https://user-images.githubusercontent.com/45202050/54495390-8ead2a00-48e3-11e9-9b8e-9dc3575b040b.gif) |
+| 2P Battle Background Music | Just a Little Smart Fighting Fellow | ![20](https://user-images.githubusercontent.com/45202050/54495391-8ead2a00-48e3-11e9-82bc-75086f8a66ed.PNG) |
+| Victory Demo | In the Shadows of Victory | ![21](https://user-images.githubusercontent.com/45202050/54495392-8ead2a00-48e3-11e9-905b-716ed29ce779.PNG) |
+| Ending | If You Gaze at Reality | ![22](https://user-images.githubusercontent.com/45202050/54495393-8f45c080-48e3-11e9-96bb-75fde47fb3e6.PNG) |
+| Continue | I Have Persistent Spirit | ![23](https://user-images.githubusercontent.com/45202050/54495395-8f45c080-48e3-11e9-8f28-18efde4cf4a4.png) |
+| Game Over | Beyond the Despair | ![24](https://user-images.githubusercontent.com/45202050/54495396-8f45c080-48e3-11e9-8b0f-4801c7a08567.PNG) |
+| Battle Records Display | Name Your Name | ![25](https://user-images.githubusercontent.com/45202050/54495397-8fde5700-48e3-11e9-858d-b127ef194852.PNG) |
 
 
 
