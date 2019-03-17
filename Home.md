@@ -6,6 +6,8 @@
 
 Fatal Fury is a fighting game series developed by SNK for the Neo Geo system which allowed player to choose one of three characters to fight against eight computer controlled characters. The gameplay follows the typical formula of most fighting games: the player fights against their opponent in best two-out-of-three matches . Each of the playable characters has special techniques that are performed by inputting specific commands in combination with the joystick and buttons. Fatal Fury was developed around the same time as Street Fighter II but Fatal Fury focused more on the timing of special moves and storytelling instead of the combos which Street Fighter II emphasised.
 
+![fatfury1414](https://user-images.githubusercontent.com/45202069/54488583-a9f84500-48a3-11e9-827e-6b0fed680897.png)
+
 
 
 ### Team members:
