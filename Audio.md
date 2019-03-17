@@ -7,6 +7,42 @@
 
 ## Music
 
+| Level | Music | Image of when it starts |
+|:---:|:---:|:---:|
+| Title Menu | Garou Densetsu Title |  |
+| Player select | Two Heads are Better than one |  |
+| Battle Start | Fight! |  |
+| Theme of DUCK KING | The Rampage Man of Downtown |  |
+| Theme of RICHARD MEYER | Haremar Religion Capoeira Faction - Song of the fight (Believer will be saved) |  |
+| Theme of MICHAEL MAX | The Ocean Knows |  |
+| Theme of TUNG FU RUE | Four Thousand Years of Chinese History |  |
+| Battle results | Results are Everything |  |
+| Middle demo | Suspicious Guy |  |
+| Theme of HWA JAI | The King Cobra is Coming |  |
+| Theme of RAIDEN | Brave Raiden |  |
+| Bonus Game Start | Let’s Begin |  |
+| Bonus Game Main Background Music | Keep Going Until the Ends of Hell |  |
+| Bonus Game Victory | You Are Great! |  |
+| Bonus Game Defeat | Sometimes Defeat Means Victory |  |
+| Theme of BILLY KANE | Hit by a Stick If You Walk Along the Bridge |  |
+| GEESE's Subordinate Person Demo | Kidnapping |  |
+| GEESE Appearance Demo | The Melancholy of Awakening |  |
+| Theme of GEESE HOWARD | Kiss for GEESE |  |
+| 2P Battle Background Music | Just a Little Smart Fighting Fellow |  |
+| Victory Demo | In the Shadows of Victory |  |
+| Ending | If You Gaze at Reality |  |
+| Continue | I Have Persistent Spirit |  |
+| Game Over | Beyond the Despair |  |
+| Battle Records Display | Name Your Name |  |
+
+
+
+
+
+
+
+
+
 1- Garou Densetsu Title → Title Menu
 
 
