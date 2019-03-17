@@ -63,8 +63,7 @@ _Player select, where you can choose between the 3 characters mentioned above._
 | Andy Bogard | Terry Bogard | Joe Higashi |
 |:-----------:|:------------:|:-----------:|
 | ![Portrait_FF_Andy](https://user-images.githubusercontent.com/45202050/54491425-cc4b8c00-48be-11e9-9c9b-8e791a76e264.png) | ![Portrait_FF_Terry](https://user-images.githubusercontent.com/45202050/54491435-ce154f80-48be-11e9-959a-e1bcec92649a.png) | ![Portrait_FF_Joe](https://user-images.githubusercontent.com/45202050/54491431-cd7cb900-48be-11e9-9e1a-a5697e786ad7.png) |
-| ![hitboxes](https://user-images.githubusercontent.com/45202050/54496173-9f15d280-48ec-11e9-867e-fdc8096b5867.png)
- | ![Hitbox_Terry](https://user-images.githubusercontent.com/45202050/54496172-9e7d3c00-48ec-11e9-8517-b76941780422.png) | ![Hitbox_Joe_Higashi](https://user-images.githubusercontent.com/45202050/54496171-9e7d3c00-48ec-11e9-96a6-c7773c500d8b.png) |
+| ![hitboxes](https://user-images.githubusercontent.com/45202050/54496173-9f15d280-48ec-11e9-867e-fdc8096b5867.png) | ![Hitbox_Terry](https://user-images.githubusercontent.com/45202050/54496172-9e7d3c00-48ec-11e9-8517-b76941780422.png) | ![Hitbox_Joe_Higashi](https://user-images.githubusercontent.com/45202050/54496171-9e7d3c00-48ec-11e9-96a6-c7773c500d8b.png) |
 
 
 
