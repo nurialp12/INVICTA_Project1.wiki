@@ -53,31 +53,90 @@ There aren’t any power-ups or items in this game and the difficulty cannot be 
 
 To play the game you can choose between 3 characters to play with: Terry Bogard, Andy Bogard and Joe Higashi.
 
-# Player select photo
+
+![fatalfury1-selq](https://user-images.githubusercontent.com/45202050/54488184-36eccf80-489f-11e9-85e5-7d6c4e43b241.gif)
+
 _Player select, where you can choose between the 3 characters mentioned above._
 
-# QUADRE CHAMPIONS CAPTURA PANTALLA
+| Andy Bogard | Terry Bogard | Joe Higashi |
+|:-----------:|:------------:|:-----------:|
+| ![Andy Bogard](https://user-images.githubusercontent.com/45202050/54489643-b635cf80-48ae-11e9-94cb-0e9bc85469b1.png) | ![Terry Bogard](https://user-images.githubusercontent.com/45202050/54489647-c3eb5500-48ae-11e9-8abb-6fef2992f090.png) | ![Joe Higashi](https://user-images.githubusercontent.com/45202050/54489645-bd5cdd80-48ae-11e9-9a8a-0ac8778e6fbd.png) |
+|
 
-The player has to play against 7 enemies before playing against the boss. You can also earn bonus points in a round where you have to kick car tires.
 
-# QUADRE ENEMICS CAPTURA PANTALLA
+The player has to play against 7 enemies before playing against the boss. You can also earn bonus points in a round where you have to arm wrestle against the CPU, pressing A repeatedly to win.
 
-# QUADRE BOSS CAPTURA PANTALLA
+| Enemy | Stage | Collision Layout |
+|:-----------:|:------------:|:-----------:|
+| Richard Meyer | 
+| Tung Fu Rue |
+| Duck King |
+| Michael Max
+| Hwa Jai |
+| Raiden |
+| Billy Kane |
 
+
+*In-game, both Myer and Meyer are used.
+
+
+
+
+| Boss | Stage | Collision Layout |
+|:-----------:|:------------:|:-----------:|
+| Geese Howard ![Geese Howard](https://user-images.githubusercontent.com/45202050/54489783-432d5880-48b0-11e9-8e5e-2c5eb51851e0.png) | 
 
 ## Gameplay
 
-Fatal Fury came out around the same time as Street Fighter II, but instead of focusing on combos, it placed more emphasis on the storytelling and the timing of the special moves.
+Fatal Fury came out around the same time as Street Fighter II, but instead of focusing on combos, it placed more emphasis on the storytelling and the timing of the special moves. In addition, the game has two planes of attack, being possible to leap from one to the other.
 
-The rules of the game are quite easy: you have to win, either against the computer or against another player, 2 out of 3 rounds to move to the next opponent. If the player loses against the computer, he has to rematch the opponent. Both fighters start with a full-health bar and the first one to get the other’s to zero, wins the round.
+The rules of the game are quite easy: you have to win, either against the computer or against another player, 2 out of 3 rounds to move to the next opponent. If the player loses against the computer, he has to rematch the opponent. Both fighters start with a full-health bar: the first one to get the other’s to zero or, if the time is up, the one who has more left, wins the round. It is possible to have a double KO (when both die at the same time), but it doesn’t happen often.
 
-The player has to either attack their opponent or block the opponent’s attacks. To attack, they have to press any buttons. However, if they are in a crouching position or they are jumping in the air, they have to also move the joystick downwards or upwards (in both cases including the diagonals), respectively. To block, we should differentiate between crouching, straight and air attacks. In the three cases, the motion with the joystick has to be done when attacked, otherwise the character will move backwards.
+The player has to either attack their opponent or block the opponent’s attacks. To attack, they have to press any of the buttons. However, if they are in a crouching position or they are jumping in the air, they have to also move the joystick downwards or upwards (in both cases including the diagonals), respectively. To block, the motion with the joystick has to be done when attacked, otherwise the character will move backwards. High straight, middle straight and air attacks can be blocked standing, whereas middle straight and low attacks can be blocked crouching. In addition, high straight attacks will go over the character’s head if they are crouching.
 
-To block these two last ones, you only have to move the joystick horizontally, while to block 
+When it comes to planes, as we said before, we have two. If both characters are on different planes, they cannot create special attacks/combos, but it’s still possible to move on it. To change planes, you only need to cast a normal attack, causing a “plane attack”, which is how it’s called to the jump of planes. In the case of Fatal Fury 1, only opponents can initialize plane switches.
+
+In addition, as we said before, in between rounds (every 2 wins), you have a minigame where you have to arm wrestle the CPU, pressing A repeatedly to win.
+
+### Enemies:
+
+**_RICHARD MEYER (Super Kickboxer)_**
+
+It’s the easiest. To beat him, it is advisable to keep him at a distance and nail him with fireball type moves and time all the attacks in general. Be careful with his spinning split kicks.
+
+**_TUNG FU RUE (Mild mannered Kung Fu martial artist/ Mr. Hyde in disguise)_**
+
+It’s the hardest. If his life bar is between ⅔ and ¼, he will be in the form of a fireball throwing huge monster which has a powerful spinning punch. To beat him, hit him with two powermoves and kick him twice or three times so he’ll revert to his original form
+
+**_DUCK KING_**
+
+It’s fairly difficult. Be careful with his kicks and his roll (this last one makes him invulnerable). With Joe and Terry you can punch/kick his roll and with Andy it is advisable to run him over once he’s on the ground.
+
+**_MICHAEL MAX (Local power boxer)_**
+
+It’s pretty difficult. It is advisable to jump over his head to kick it and to low kick him. Be aware of the Tornado Crusher Fireball.
+
+**_HWA JAI (The expert Muei-Thai)_**
+
+It his life bar is not below ⅓, he is pretty easy. On the other hand, if it is below ⅓, he develops a “ROCKET!” powermove, which makes more damage and only charges can get to him, since he is too fast to do other moves. Andy’s Acrobatic Aerial Foot Dive is advisable to use.
+
+**_RAIDEN (The Circus Big Man/Wrestler)_**
+
+It’s very difficult. Be aware of his belly flops, his foot sweeps and he can head butt you. He also has a nasty flame breath which can be used in your favour but if you don’t block it, you take a lot of damage.You can know him down using that special attack if you punch him while standing at ½ the screen distance from him when he fires it. Andy’s Acrobatic Aerial Foot Dive does a lot of damage but has to be done when Raiden is not using his breathing flame. However, it is advisable the his Shadow Elbow Slice to run him over when he gets up.
+
+**_BILLY KANE (The Nasty Stick Man)_**
+
+It can be very difficult, especially since he has a wide range of attack with his stick. His attacks can be very powerful but give you the chance to throw him, which is advisable. However, once he loses his stick, you cannot throw him. He loses his stick when you throw him, you knock him down with a special attack or when he throws his stick at you. Be careful with his aerial jump, his thrown twirl and when he vaults into you.
 
 
+### The boss:
 
-### Gameplay: Controls
+**_GEESE HOWARD (Super Martial Arts Champion)_**
+
+It’s the most difficult, especially since combos don’t work well on him. He is stronger than the other enemies by 20% and faster and he can easily grab you, even when you are attacking him. Be aware of his kick, which is super long and is extended through all his jump. It is advisable to jump and nail him with a kick if you are Andy or Terry or a punch if you are Joe when he throws his Fast Powerwave or to calculate the distance, jump in, walp up and throw him.
+
+
+## _Gameplay: Controls_
 
 First we are going to describe the hardware’s input (control panel of the Neo Geo Arcade) used to play with:
 
@@ -87,11 +146,58 @@ You have two different control panels, so two people can play at the same time a
 
 The joystick works as follows:
 
+
 # JOYSTICK CONTROLS IMAGE
 
-### Gameplay: Combos
+The game itself doesn’t use the D button. The other three are A to punch, B to kick and C to throw (while holding either back or forward and if you are close to your opponent, they are unblockable). The other three white buttons are self-explanatory: 2 to select the players and the third one to select the game.
 
 
+
+## _Gameplay: Combos_
+
+The player’s champions different moves and combos:
+
+**_TERRY BOGARD_**
+
+| Attack | Command |
+|:------:|:-------:|
+| Buster Throw |
+| Power Move |
+| Burn Knuckle |
+| Crack Shoot |
+| Rising Tackle |
+
+**_ANDY BOGARD_**
+
+| Attack | Command |
+|:------:|:-------:|
+| Backdrop |
+| Hishoken |
+| Zaneiken |
+| Shoryudan |
+| Kuhadan |
+
+**_JOE HIGASHI_**
+
+| Attack | Command |
+|:------:|:-------:|
+| Headlock Throw |
+| Hurricane Upper |
+| TNT Punch |
+| Slash Kick |
+| Tiger Kick |
+
+
+In other consoles (other versions), the enemies are playable in the multiplayer modes, but it's not the case of the Neo Geo console.
+
+With these special attacks, the enemy takes always damage, even when blocked (“tick damage”) they remove a single hit point of the health bar. However, if you miss, there is a pause afterwards, leaving you vulnerable.
+
+It also exist a desperation move: after the player has lost a certain amount of life, the bar will start flashing, which will allow a desperation move, which inflicts a large amount of damage after a complicated input pattern.
+
+
+
+
+***
 
 
 [Go back to the Home page.](https://github.com/nurialp12/INVICTA_Project1/wiki)
