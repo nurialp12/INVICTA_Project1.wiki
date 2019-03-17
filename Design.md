@@ -63,6 +63,8 @@ _Player select, where you can choose between the 3 characters mentioned above._
 | Andy Bogard | Terry Bogard | Joe Higashi |
 |:-----------:|:------------:|:-----------:|
 | ![Portrait_FF_Andy](https://user-images.githubusercontent.com/45202050/54491425-cc4b8c00-48be-11e9-9c9b-8e791a76e264.png) | ![Portrait_FF_Terry](https://user-images.githubusercontent.com/45202050/54491435-ce154f80-48be-11e9-959a-e1bcec92649a.png) | ![Portrait_FF_Joe](https://user-images.githubusercontent.com/45202050/54491431-cd7cb900-48be-11e9-9e1a-a5697e786ad7.png) |
+| ![hitboxes](https://user-images.githubusercontent.com/45202050/54496173-9f15d280-48ec-11e9-867e-fdc8096b5867.png)
+ | ![Hitbox_Terry](https://user-images.githubusercontent.com/45202050/54496172-9e7d3c00-48ec-11e9-8517-b76941780422.png) | ![Hitbox_Joe_Higashi](https://user-images.githubusercontent.com/45202050/54496171-9e7d3c00-48ec-11e9-96a6-c7773c500d8b.png) |
 
 
 
@@ -72,7 +74,7 @@ The player has to play against 7 enemies before playing against the boss. You ca
 |:-----------:|:------------:|:-----------:|
 | Richard Meyer  ![Portrait_FF_Richard](https://user-images.githubusercontent.com/45202050/54491434-ce154f80-48be-11e9-8c1c-e90ddc7a8763.png) | Pao Pao Cafe |
 | Tung Fu Rue  ![Portrait_FF_Tung](https://user-images.githubusercontent.com/45202050/54491436-ceade600-48be-11e9-8af8-ac8503eab87b.png) | Sound Beach |
-| Duck King  ![Portrait_FF_Duck_King](https://user-images.githubusercontent.com/45202050/54491427-cce42280-48be-11e9-81ac-a7e7081ca25b.png) | The West Subway |
+| Duck King  ![Portrait_FF_Duck_King](https://user-images.githubusercontent.com/45202050/54491427-cce42280-48be-11e9-81ac-a7e7081ca25b.png) | The West Subway | ![Hitbox_DuckKing](https://user-images.githubusercontent.com/45202050/54496170-9e7d3c00-48ec-11e9-8174-8893c4c0d2ed.png) |
 | Michael Max  ![Portrait_FF_Michael](https://user-images.githubusercontent.com/45202050/54491432-ce154f80-48be-11e9-89bd-62680e843f8c.png) | Howard Arena |
 | Hwa Jai  ![Portrait_FF_Hwa](https://user-images.githubusercontent.com/45202050/54491429-cd7cb900-48be-11e9-8e7e-545516705e46.png) | Happy Park |
 | Raiden  ![Portrait_FF_Raiden](https://user-images.githubusercontent.com/45202050/54491433-ce154f80-48be-11e9-8910-af78117e2319.png) | Dream Amusement Park |
