@@ -79,6 +79,8 @@ Notice that there are pictures, spritesheets, etc. that we have taken from the N
 
 [Neo Geo](http://forum.arcadecontrols.com/index.php?topic=104488.0) (Last access: 17/03/2019)
 
+[Fondos](https://snk.fandom.com/wiki/Fatal_Fury_(series))
+
 
 ### _UI_
 
