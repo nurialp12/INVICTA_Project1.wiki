@@ -10,7 +10,8 @@
 
 Upon entering the game, the first thing you see is the NEO-GEO logo and the model of the machine playing it opening the Intro video, which will be played on a loop until a coin is inserted.
 
-*Foto*
+![fatfury1000](https://user-images.githubusercontent.com/45202069/54484096-8f9c7800-485f-11e9-8f2b-fe27ca40c53e.png)
+
 
 The video consists of the Main Menu followed by a brief demonstration of the gameplay and the Top Scores.
 When you enter a coin you can see the Main Menu and right after that a revision of the controls.
