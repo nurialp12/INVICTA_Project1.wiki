@@ -187,7 +187,9 @@ Notice that there are pictures, spritesheets, etc. that we have taken from the N
 ### _Art_
 
 [Shinkiro](https://es.wikipedia.org/wiki/Shinkiro)
+
 [Concept Art 1](http://kobayashisdomain.blogspot.com/2016/04/el-arte-de-fatal-fury-1991-shinkiro.html)
+
 [Concept Art 2](https://www.fightersgeneration.com/np5/gm/ff-pro6.jpg)
 
 
