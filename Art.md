@@ -14,7 +14,7 @@ Here you can see the different covers for the game.
 
 ![Poster3](https://user-images.githubusercontent.com/45202083/54495274-b94ab300-48e2-11e9-9706-0e63cb517e36.jpg)
 
-As you can see, they are very similar to the art that would be seen in the promotional posters for an action movie of the 90s or to the cover of a comic book.
+As you can see, they are very similar to the art that would be seen in the promotional posters for an action movie of the 90s or to the cover of a [comic book](https://github.com/nurialp12/INVICTA_Project1/tree/master/Resources/Concept/Prologue).
 wd
 #### Character design
 Shinkiro was also the responsible for this promotional art of the characters:
@@ -97,13 +97,13 @@ You can see the spritesheet here.
 
 ## Sprites
 
-* [Main Characters](INVICTA_Project1/Resources/Sprites/Main Characters/)
+* [Main Characters](https://github.com/nurialp12/INVICTA_Project1/tree/master/Resources/Sprites/Main%20Characters)
 
-* [Enemies](INVICTA_Project1/Resources/Sprites/Enemies/)
+* [Enemies](https://github.com/nurialp12/INVICTA_Project1/tree/master/Resources/Sprites/Enemies)
 
-* [Backgrounds](INVICTA_Project1/Resources/Sprites/Backgrounds/)
+* [Backgrounds](https://github.com/nurialp12/INVICTA_Project1/tree/master/Resources/Sprites/Backgrounds)
 
-* [UI](INVICTA_Project1/Resources/Sprites/UI/)
+* [UI](https://github.com/nurialp12/INVICTA_Project1/tree/master/Resources/Sprites/UI)
 
 
 
