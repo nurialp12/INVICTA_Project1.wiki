@@ -88,7 +88,42 @@ If you beat the seventh round, a celebration will start:
 
 *Foto*
 
-Right after that, however, you get 
+Right after that, however, you get abducted:
+
+*Fotos*
+
+Then you face Geese himself:
+
+*Foto*
+
+If you win, a cinematic will play of Geese falling from the window:
+
+*Foto*
+
+After that, there's a closing cinematic:
+
+*Foto*
+
+Followed by the credits:
+
+*Foto*
+
+After the credits you see a succession of all the characters in the game:
+
+*Foto*
+
+Then there's a fade out of the Fatal Fury logo:
+
+*Fotos*
+
+Finally you see the rankings of the Top Scores:
+
+*Fotos*
+
+And then, Game Over:
+
+*Foto*
+
 
 ## In game:
 
