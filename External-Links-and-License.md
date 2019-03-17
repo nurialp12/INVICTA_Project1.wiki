@@ -55,6 +55,17 @@ Notice that there are pictures, spritesheets, etc. that we have taken from the N
 
 ### _General Analysis_
 
+[In game](http://otakusilver.online.fr/jeuxvideo/img/fatal-fury1b.gif)
+
+[Street Fighter II](http://fightland.vice.com/blog/i-found-mma-through-street-fighter-ii)
+
+[Art of Fighting](https://www.destructoid.com/art-of-fighting-2-available-now-on-nintendo-switch-482311.phtml)
+
+[Mortal Kombat](https://www.gog.com/game/mortal_kombat_123)
+
+[Fatal Fury: Neo Geo's Version](https://en.wikipedia.org/wiki/SNK_Arcade_Classics_Vol._1)
+
+[Fatal Fury: PlayStation 2's Version](https://www.playstation.com/es-sv/games/aca-neogeo-fatal-fury-ps4/)
 
 ### _Design_
 
