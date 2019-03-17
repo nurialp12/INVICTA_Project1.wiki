@@ -19,7 +19,7 @@ Fatal Fury is a fighting game series developed by SNK for the Neo Geo system whi
 
 **QA:** Tomás Carreras Ugarte
 
-	[GitHub: tomascarreras1000](https://github.com/tomascarreras1000)
+	GitHub: tomascarreras1000
 **Art:** Enric Durán
 
 	GitHub:	EnricGDV
@@ -29,7 +29,6 @@ Fatal Fury is a fighting game series developed by SNK for the Neo Geo system whi
 **Code:** Alex López Agudo
 
 	GitHub: AlexLA99
-
 
 # Index
 
