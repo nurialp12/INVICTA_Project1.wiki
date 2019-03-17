@@ -13,7 +13,7 @@ bellow:
 
 jic: https://www.youtube.com/watch?v=EdcM2x3tSDQ&t=64s
 
-![fatfury1000](https://user-images.githubusercontent.com/45202069/54484096-8f9c7800-485f-11e9-8f2b-fe27ca40c53e.png)
+![Neo Geo](https://user-images.githubusercontent.com/45202069/54490964-e1262080-48ba-11e9-9417-95b7d2374868.png)
 
 
 The rest of the video consists of a short animation before the Main Menu, followed by a brief demonstration of the gameplay and the Top Scores:
@@ -39,9 +39,9 @@ Then you have 5 seconds to choose a fighter:
 
 And after that, 5 more seconds to select the first stage:
 
-![fatfury1036](https://user-images.githubusercontent.com/45202069/54489563-dadd7780-48ad-11e9-8bbb-8000504f96b2.png)
+![fatfury1043](https://user-images.githubusercontent.com/45202069/54490891-61985180-48ba-11e9-9a1d-c46deab7eaf3.png)
 
-And finally, before the combat itself, we see a presentation of the fighters:
+And finally, before the combat, we see a presentation of the fighters:
 
 ![fatfury1058](https://user-images.githubusercontent.com/45202069/54489576-f2b4fb80-48ad-11e9-9387-eb71c0aeda01.png)
 
@@ -53,7 +53,7 @@ If you loose a screen will apear:
 
 ![Defeat](https://user-images.githubusercontent.com/45202069/54489660-f1d09980-48ae-11e9-8141-238924c500f2.png)
 
-Then you will have ten seconds to enter another credit totry again:
+Then you will have ten seconds to enter another credit to try again:
 
 ![Continue](https://user-images.githubusercontent.com/45202069/54489810-a4edc280-48b0-11e9-8a23-4770d20db28c.png)
 
