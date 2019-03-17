@@ -65,11 +65,11 @@ _Player select, where you can choose between the 3 characters mentioned above._
 
 The player has to play against 7 enemies before playing against the boss. You can also earn bonus points in a round where you have to arm wrestle against the CPU, pressing A repeatedly to win.
 
-| Enemy | Stage | Collision Layout |
-|:-----------:|:------------:|:-----------:|
+| Enemy | Stage | 
+|:-----------:|:------------:|
 | Richard Meyer  ![Portrait_FF_Richard](https://user-images.githubusercontent.com/45202050/54491434-ce154f80-48be-11e9-8c1c-e90ddc7a8763.png) | Pao Pao Cafe  ![](https://vignette.wikia.nocookie.net/snk/images/6/63/Ff_1.gif/revision/latest?cb=20150330161757) |
 | Tung Fu Rue  ![Portrait_FF_Tung](https://user-images.githubusercontent.com/45202050/54491436-ceade600-48be-11e9-8af8-ac8503eab87b.png) | Howard Arena  ![](https://vignette.wikia.nocookie.net/snk/images/4/48/Ff_3.gif/revision/latest?cb=20150330161828) |
-| Duck King  ![Portrait_FF_Duck_King](https://user-images.githubusercontent.com/45202050/54491427-cce42280-48be-11e9-81ac-a7e7081ca25b.png) | The West Subway  ![](https://vignette.wikia.nocookie.net/snk/images/8/82/Ff_4.gif/revision/latest?cb=20150330161838) | ![Hitbox_DuckKing](https://user-images.githubusercontent.com/45202050/54496170-9e7d3c00-48ec-11e9-8174-8893c4c0d2ed.png) |
+| Duck King  ![Portrait_FF_Duck_King](https://user-images.githubusercontent.com/45202050/54491427-cce42280-48be-11e9-81ac-a7e7081ca25b.png) | The West Subway  ![](https://vignette.wikia.nocookie.net/snk/images/8/82/Ff_4.gif/revision/latest?cb=20150330161838) | 
 | Michael Max  ![Portrait_FF_Michael](https://user-images.githubusercontent.com/45202050/54491432-ce154f80-48be-11e9-89bd-62680e843f8c.png) | Sound Beach  ![](https://vignette.wikia.nocookie.net/snk/images/7/76/Ff_2.gif/revision/latest?cb=20150330161816) |
 | Hwa Jai  ![Portrait_FF_Hwa](https://user-images.githubusercontent.com/45202050/54491429-cd7cb900-48be-11e9-8e7e-545516705e46.png) | Happy Park  ![](https://vignette.wikia.nocookie.net/snk/images/0/03/Ff_5.gif/revision/latest?cb=20150330161852) |
 | Raiden  ![Portrait_FF_Raiden](https://user-images.githubusercontent.com/45202050/54491433-ce154f80-48be-11e9-8910-af78117e2319.png) | Dream Amusement Park  ![](https://vignette.wikia.nocookie.net/snk/images/5/58/Ff_6.gif/revision/latest?cb=20150330161902) |
@@ -81,8 +81,8 @@ The player has to play against 7 enemies before playing against the boss. You ca
 
 
 
-| Boss | Stage | Collision Layout |
-|:-----------:|:------------:|:-----------:|
+| Boss | Stage | 
+|:-----------:|:------------:|
 | Geese Howard    ![Portrait_FF_Geese](https://user-images.githubusercontent.com/45202050/54491428-cd7cb900-48be-11e9-91dd-6a673e214b9d.png) | Geese's Building  ![](https://vignette.wikia.nocookie.net/snk/images/b/b3/Ff_8.gif/revision/latest?cb=20150401074353) |
 
 ## Gameplay
