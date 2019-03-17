@@ -37,7 +37,7 @@ All rights reserved to the developers and publishers of the original release. Th
 
 [**HORIZON REBORN**](https://github.com/JBGelsenorJ/Proyecto1-Citm/wiki)
 
-[**NIKANIS**](https://github.com/NIKANIS/PROJECT-I-/wiki)
+[**RandomCali Studio**](https://github.com/NIKANIS/PROJECT-I-/wiki)
 
 
 
