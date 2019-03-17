@@ -61,7 +61,7 @@ _Player select, where you can choose between the 3 characters mentioned above._
 | Andy Bogard | Terry Bogard | Joe Higashi |
 |:-----------:|:------------:|:-----------:|
 | ![Andy Bogard](https://user-images.githubusercontent.com/45202050/54489643-b635cf80-48ae-11e9-94cb-0e9bc85469b1.png) | ![Terry Bogard](https://user-images.githubusercontent.com/45202050/54489647-c3eb5500-48ae-11e9-8abb-6fef2992f090.png) | ![Joe Higashi](https://user-images.githubusercontent.com/45202050/54489645-bd5cdd80-48ae-11e9-9a8a-0ac8778e6fbd.png) |
-|
+
 
 
 The player has to play against 7 enemies before playing against the boss. You can also earn bonus points in a round where you have to arm wrestle against the CPU, pressing A repeatedly to win.
@@ -149,7 +149,7 @@ The joystick works as follows:
 
 # JOYSTICK CONTROLS IMAGE
 
-The game itself doesn’t use the D button. The other three are A to punch, B to kick and C to throw (while holding either back or forward and if you are close to your opponent, they are unblockable). The other three white buttons are self-explanatory: 2 to select the players and the third one to select the game.
+The game itself doesn’t use the D button. The other three are A  ![Arcade-NeoGeo-A](https://user-images.githubusercontent.com/45202050/54490462-3c094900-48b6-11e9-966b-26603af4d401.png)  ![Arcade-Button-APunch](https://user-images.githubusercontent.com/45202050/54490459-3b70b280-48b6-11e9-8c1f-d204488b07fd.png)  to punch, B  ![Arcade-NeoGeo-B](https://user-images.githubusercontent.com/45202050/54490463-3c094900-48b6-11e9-8aa8-30b53a59fff4.png)  ![Arcade-Button-BKick](https://user-images.githubusercontent.com/45202050/54490460-3b70b280-48b6-11e9-8125-5afa9ac092c1.png)  to kick and C  ![Arcade-NeoGeo-C](https://user-images.githubusercontent.com/45202050/54490464-3c094900-48b6-11e9-9723-97b42f4938fb.png)  to throw (while holding either back or forward and if you are close to your opponent, they are unblockable). The other three white buttons are self-explanatory: 2 to select the players and the third one to select the game.
 
 
 
@@ -161,32 +161,37 @@ The player’s champions different moves and combos:
 
 | Attack | Command |
 |:------:|:-------:|
-| Buster Throw |
-| Power Move |
-| Burn Knuckle |
-| Crack Shoot |
-| Rising Tackle |
+| Buster Throw* |  ![Arcade-Stick-Right](https://user-images.githubusercontent.com/45202050/54490470-3d3a7600-48b6-11e9-8365-d75417369e1a.png)  ![Arcade-NeoGeo-C](https://user-images.githubusercontent.com/45202050/54490464-3c094900-48b6-11e9-9723-97b42f4938fb.png)  |
+| Power Wave |  ![Arcade-Stick-Qcf](https://user-images.githubusercontent.com/45202050/54490468-3ca1df80-48b6-11e9-86ab-b76f50a6cfdd.png)  ![Arcade-Button-APunch](https://user-images.githubusercontent.com/45202050/54490459-3b70b280-48b6-11e9-8c1f-d204488b07fd.png)  |
+| Burn Knuckle |  ![Arcade-Stick-Qcb](https://user-images.githubusercontent.com/45202050/54490467-3ca1df80-48b6-11e9-8dd9-d4a4285a3c6a.png)  ![Arcade-Button-APunch](https://user-images.githubusercontent.com/45202050/54490459-3b70b280-48b6-11e9-8c1f-d204488b07fd.png)  |
+| Crack Shoot |  ![Arcade-Stick-CDb](https://user-images.githubusercontent.com/45202050/54490998-1a5e9080-48bb-11e9-8292-98742a060ef5.png)   ![Arcade-Stick-UR](https://user-images.githubusercontent.com/45202050/54491004-1b8fbd80-48bb-11e9-8219-217250eed0ba.png)   ![Arcade-Button-BKick](https://user-images.githubusercontent.com/45202050/54490992-19c5fa00-48bb-11e9-897b-e6040570c393.png)  |
+| Rising Tackle |  ![Arcade-Stick-CDU](https://user-images.githubusercontent.com/45202050/54490999-1a5e9080-48bb-11e9-9c6b-442938f2ff3e.png)  ![Arcade-Button-APunch](https://user-images.githubusercontent.com/45202050/54490991-19c5fa00-48bb-11e9-917a-b3aa9c2b2146.png)  |
+
+*The player has to be close to the enemy.
 
 **_ANDY BOGARD_**
 
 | Attack | Command |
 |:------:|:-------:|
-| Backdrop |
-| Hishoken |
-| Zaneiken |
-| Shoryudan |
-| Kuhadan |
+| Backdrop* |  ![Arcade-Stick-Right](https://user-images.githubusercontent.com/45202050/54491003-1af72700-48bb-11e9-9593-95881a8e5f0e.png)  ![Arcade-NeoGeo-C](https://user-images.githubusercontent.com/45202050/54490997-1a5e9080-48bb-11e9-8479-c703c08b09d8.png)  |
+| Hishoken |  ![Arcade-Stick-Qcf](https://user-images.githubusercontent.com/45202050/54491002-1af72700-48bb-11e9-823e-3b330a736b66.png)  ![Arcade-Button-APunch](https://user-images.githubusercontent.com/45202050/54490991-19c5fa00-48bb-11e9-917a-b3aa9c2b2146.png)  |
+| Zaneiken |  ![Arcade-Stick-Left](https://user-images.githubusercontent.com/45202050/54491117-1717d480-48bc-11e9-8680-528b2c4572ab.png)  ![Arcade-Stick-Right](https://user-images.githubusercontent.com/45202050/54491120-17b06b00-48bc-11e9-906b-d4ee258ff0e0.png)  ![Arcade-Button-APunch](https://user-images.githubusercontent.com/45202050/54491106-15e6a780-48bc-11e9-93fe-170360e1c713.png)  |
+| Shoryudan |  ![Arcade-Stick-CDU](https://user-images.githubusercontent.com/45202050/54491115-1717d480-48bc-11e9-9a93-ba39c49e155e.png)  ![Arcade-Button-APunch](https://user-images.githubusercontent.com/45202050/54491106-15e6a780-48bc-11e9-93fe-170360e1c713.png)  |
+| Kuhadan |  ![Arcade-Stick-CDb](https://user-images.githubusercontent.com/45202050/54491114-1717d480-48bc-11e9-9036-d57c6bef3ed9.png)  ![Arcade-Stick-UR](https://user-images.githubusercontent.com/45202050/54491121-17b06b00-48bc-11e9-9d9e-12bea84ce886.png)  ![Arcade-Button-BKick](https://user-images.githubusercontent.com/45202050/54491108-15e6a780-48bc-11e9-8aee-c2e9ab3a13a8.png)  |
+
+*The player has to be close to the enemy.
 
 **_JOE HIGASHI_**
 
 | Attack | Command |
 |:------:|:-------:|
-| Headlock Throw |
-| Hurricane Upper |
-| TNT Punch |
-| Slash Kick |
-| Tiger Kick |
+| Headlock Throw* |  ![Arcade-Stick-Right](https://user-images.githubusercontent.com/45202050/54491120-17b06b00-48bc-11e9-906b-d4ee258ff0e0.png)  ![Arcade-NeoGeo-C](https://user-images.githubusercontent.com/45202050/54491113-167f3e00-48bc-11e9-97a9-0a3485cef30c.png)  |
+| Hurricane Upper |  ![Arcade-Stick-Hcf](https://user-images.githubusercontent.com/45202050/54491116-1717d480-48bc-11e9-9567-a052bd18bc1d.png)  ![Arcade-Button-APunch](https://user-images.githubusercontent.com/45202050/54491106-15e6a780-48bc-11e9-93fe-170360e1c713.png)  |
+| TNT Punch |  ![Arcade-Button-APunch](https://user-images.githubusercontent.com/45202050/54491106-15e6a780-48bc-11e9-93fe-170360e1c713.png)  ![Arcade-Modifier-Tap](https://user-images.githubusercontent.com/45202050/54491109-167f3e00-48bc-11e9-8f57-93d7d36b1c2c.png)  |
+| Slash Kick |  ![Arcade-Stick-Qcb](https://user-images.githubusercontent.com/45202050/54491118-1717d480-48bc-11e9-8c21-595e0f99789a.png)  ![Arcade-Button-BKick](https://user-images.githubusercontent.com/45202050/54491108-15e6a780-48bc-11e9-8aee-c2e9ab3a13a8.png)  |
+| Tiger Kick |  ![Arcade-Stick-CDb](https://user-images.githubusercontent.com/45202050/54491114-1717d480-48bc-11e9-9036-d57c6bef3ed9.png)  ![Arcade-Stick-UR](https://user-images.githubusercontent.com/45202050/54491121-17b06b00-48bc-11e9-9d9e-12bea84ce886.png)  ![Arcade-Button-BKick](https://user-images.githubusercontent.com/45202050/54491108-15e6a780-48bc-11e9-8aee-c2e9ab3a13a8.png)  |
 
+*The player has to be close to the enemy.
 
 In other consoles (other versions), the enemies are playable in the multiplayer modes, but it's not the case of the Neo Geo console.
 
