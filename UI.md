@@ -15,7 +15,8 @@ bellow:
 
 jic: https://www.youtube.com/watch?v=EdcM2x3tSDQ&t=64s
 
-![Neo Geo](https://user-images.githubusercontent.com/45202069/54490964-e1262080-48ba-11e9-9417-95b7d2374868.png)
+[![Neo Geo](https://user-images.githubusercontent.com/45202069/54490964-e1262080-48ba-11e9-9417-95b7d2374868.png)
+](https://www.youtube.com/watch?v=EdcM2x3tSDQ&t=64s)
 
 
 The rest of the video consists of a short animation before the Main Menu, followed by a brief demonstration of the gameplay and the Top Scores:
