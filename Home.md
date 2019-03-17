@@ -25,7 +25,8 @@ Fatal Fury is a fighting game series developed by SNK for the Neo Geo system whi
 
 
 
-![Captura1_foto](https://user-images.githubusercontent.com/45202050/54275469-fa616100-458a-11e9-8ae3-1091fb0eb7be.PNG)
+![foto](https://user-images.githubusercontent.com/45202050/54494645-dd0afa80-48dc-11e9-9ecb-0e7b0ffe4e87.png)
+
 
 **QA:** Tomás Carreras Ugarte
 
