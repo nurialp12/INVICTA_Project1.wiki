@@ -122,7 +122,7 @@ And then, Game Over:
 
 ## In game:
 
-![InGame](https://user-images.githubusercontent.com/45202069/54491126-26971d80-48bc-11e9-9fab-24b361ed057e.png)
+![InGame](https://user-images.githubusercontent.com/45202069/54491214-e5533d80-48bc-11e9-8ddd-a07b1ec4b855.png)
 
 
 
