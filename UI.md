@@ -1,10 +1,8 @@
 # Page content
 
-**_INDEX_**
-
-### * Workflow of Menus
-### * InGame UI
-### * UI Sprites
+[Workflow of Menus](https://github.com/nurialp12/INVICTA_Project1/wiki/UI#worflow-of-menus)
+[InGame](https://github.com/nurialp12/INVICTA_Project1/wiki/UI#in-game)
+[UI Sprites]()
 
 ## Worflow of Menus
 
@@ -120,11 +118,16 @@ And then, Game Over:
 ![fatfury1672](https://user-images.githubusercontent.com/45202069/54490445-19773000-48b6-11e9-82f9-5c4617cd212c.png)
 
 
-## In game:
+## In game
 
 ![InGame](https://user-images.githubusercontent.com/45202069/54491214-e5533d80-48bc-11e9-8ddd-a07b1ec4b855.png)
 
 
+
+## UI Sprites
+
+
+***
 
 
 [Go back to the Home page.](https://github.com/nurialp12/INVICTA_Project1/wiki)
