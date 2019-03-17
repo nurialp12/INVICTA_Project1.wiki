@@ -32,46 +32,61 @@ You get to choose the order of the first four levels:
 
 #### Pao Pao Cafe
 This level is inspired in Thai culture and the idea of a cafe that is also a dojo for martial arts. There are clear eastern culture references like the dragon statues, the pattern in the carpet, the gates that can be seen in the building and the color palet. The design of the enemy is that of a Muay Thai martial artist, who makes very exaggerated and acrobatic movements reminiscent of capoeira.
-You can see the tileset here.
+
+You can see the background here.
 
 #### Sound Beach
 The art in this level reflects the typical vision of a californian beach, including palm trees, a surfboard renting cottage and the blue sea. There is also a crowd watching the fight. This level is featured in three different times of the day.
 The enemy is an american boxer, clearly stated by the gloves he’s wearing and his movements, which are powerful but agile.
-You can see the tileset here.
+
+You can see the background here.
 
 #### Howard Arena
 Going back to the eastern settings, in this area there are clear references to chinese culture, as we can see again the dragons on the building’s wall and the architecture of the different buildings seen. This level can feature either rain or an electric storm in the background.
 Tung Fu Rue wears the traditional indumentary of a Chinese martial artist and makes precise movements, but when he transforms and rips it, his movements become deadly but obnoxious.
-You can see the tileset here.
+
+You can see the background here.
 
 #### The West Subway
 Presenting the imagery of an outskirts street, this level contains pretty colourful designs and a clear californian vibe, it relates to the high energy of the enemy’s movements and design by having a pretty busy background that includes flashy buildings, a rock band and an audience.
-You can see the tileset here.
+
+You can see the background here.
 
 #### Happy Park
 This level shows a park or a square in the middle of the city, surrounded by tall buildings and big crowd of people. The character design of Hwa Jai, that looks like a street delinquent, goes with the location, specially when he gets drunk and transforms.
 This level features a quite wide color palette.
-You can see the tileset here.
+
+You can see the background here.
 
 #### Dream Amusement Park
 Following with the same western vibe, this round features an amusement park at different times of the day, with different rides and bystanders. The fun and flashy elements of the background go perfectly with the enemy featured here, who wears a striking wrestling outfit and makes big and bold movements.
-You can see the tileset here.
+
+You can see the background here.
 
 #### South Town Village
 Clearly inspired by the Golden Gate in San Francisco, this fight is set in the middle of the road. Cars and a big crowd of people are featured. This relates to Billy Kane, who has a ‘yankee’ fighting style and design, even in the color palette of his outfit, that is the same as in the USA flag.
-You can see the tileset here.
+
+You can see the background here.
 
 #### Geese Building
 We end the game going back to eastern references, this area resembles the inside of the attic of a wealthy person, decorated with Hindu-like statues and patterns. It also has large windows from which the whole city can be seen. This is clearly property of the enemy, Geese Howard, who is a powerful influence in the city.
-You can see the tileset here.
+
+You can see the background here.
 
 #### Bonus Round
 This level represents the usual arm wrestling machines seen at the arcade.
-You can see the tileset here.
+
+You can see the spritesheet here.
 
 ## Sprites
 
+* Main Characters
 
+* Enemies
+
+* Backgrounds
+
+* UI
 
 
 
