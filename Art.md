@@ -13,6 +13,7 @@ Here you can see the different covers for the game.
 ![Poster2](https://user-images.githubusercontent.com/45202083/54495273-b94ab300-48e2-11e9-898f-136693b2804b.jpg)
 
 ![Poster3](https://user-images.githubusercontent.com/45202083/54495274-b94ab300-48e2-11e9-9706-0e63cb517e36.jpg)
+
 As you can see, they are very similar to the art that would be seen in the promotional posters for an action movie of the 90s or to the cover of a comic book.
 wd
 #### Character design
