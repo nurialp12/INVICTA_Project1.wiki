@@ -1,12 +1,22 @@
-# OUR LOGO
 
-# FATAL FURY LOGO
+***
 
-![Captura2_fatalfury](https://user-images.githubusercontent.com/45202050/54275574-457b7400-458b-11e9-99ea-59c0f1111f97.PNG)
+***
+
+![Logo](https://user-images.githubusercontent.com/45202050/54493833-9a452480-48d4-11e9-974f-eff72c589dc6.png)
+
+***
+
+***
+
+
+![Fatalfurylogo](https://user-images.githubusercontent.com/45202050/54493944-936ae180-48d5-11e9-84dd-8394be766b35.png)
+
+
 
 Fatal Fury is a fighting game series developed by SNK for the Neo Geo system which allowed player to choose one of three characters to fight against eight computer controlled characters. The gameplay follows the typical formula of most fighting games: the player fights against their opponent in best two-out-of-three matches . Each of the playable characters has special techniques that are performed by inputting specific commands in combination with the joystick and buttons. Fatal Fury was developed around the same time as Street Fighter II but Fatal Fury focused more on the timing of special moves and storytelling instead of the combos which Street Fighter II emphasised.
 
-![kane](https://user-images.githubusercontent.com/45202069/54489301-24789300-48ab-11e9-8863-ee0dd11e2146.png)
+![Captura Fatal Fury](https://www.playstationlifestyle.net/assets/uploads/2016/09/fatalfuryps4.jpg)
 
 
 
@@ -30,6 +40,7 @@ Fatal Fury is a fighting game series developed by SNK for the Neo Geo system whi
 
 	GitHub: AlexLA99
 
+
 # Index
 
 
@@ -44,6 +55,8 @@ Fatal Fury is a fighting game series developed by SNK for the Neo Geo system whi
 [5. Art ](https://github.com/nurialp12/INVICTA_Project1/wiki/Art)
 
 [6. External links and license ](https://github.com/nurialp12/INVICTA_Project1/wiki/External-Links-and-License)
+
+
 
 
 
