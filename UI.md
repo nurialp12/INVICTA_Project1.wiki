@@ -39,6 +39,57 @@ Then we have the fight itself:
 
 *Foto*
 
+If you loose a screen will apear:
+
+*Foto*
+
+Then you will have ten seconds to enter another credit and try again:
+
+*Foto*
+
+If you don't enter any additional credit, it's game over:
+
+*Foto*
+
+Then you will be redirected to the main menu.
+If you win, however, a different screen will appear:
+
+*Foto*
+
+Then you can see what Geese Howard's reaction:
+
+*Foto*
+
+If you win 2 games in a row, you gain acces to a bonus round which consists of an arm wrestle:
+
+*Foto*
+
+After this round you are given a tip, for example, a combo:
+
+*Foto*
+
+After four victories there's another bonus round:
+
+*Foto*
+
+Followed by another tip:
+ 
+*Foto*
+
+After six rounds, you go to the third and last bonus round:
+
+*Foto*
+
+And the third and last tip:
+ 
+*Foto*
+
+If you beat the seventh round, a celebration will start:
+
+*Foto*
+
+Right after that, however, you get 
+
 ## In game:
 
 *Foto*
