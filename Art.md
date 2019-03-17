@@ -8,13 +8,29 @@ As proof of its clear inspiration from comic books, there is even a promotional 
 ### Concept Art
 #### Covers
 Here you can see the different covers for the game.
+![Poster1](https://user-images.githubusercontent.com/45202083/54495272-b8b21c80-48e2-11e9-88f7-cfed0c02b47b.jpg)
 
+![Poster2](https://user-images.githubusercontent.com/45202083/54495273-b94ab300-48e2-11e9-898f-136693b2804b.jpg)
+
+![Poster3](https://user-images.githubusercontent.com/45202083/54495274-b94ab300-48e2-11e9-9706-0e63cb517e36.jpg)
 As you can see, they are very similar to the art that would be seen in the promotional posters for an action movie of the 90s or to the cover of a comic book.
 wd
 #### Character design
 Shinkiro was also the responsible for this promotional art of the characters:
+![Billy](https://user-images.githubusercontent.com/45202083/54495266-b780ef80-48e2-11e9-8147-32730ae622a5.jpg)
+![Duck](https://user-images.githubusercontent.com/45202083/54495267-b780ef80-48e2-11e9-8dfc-e0bdfe93e41a.jpg)
+![Geese](https://user-images.githubusercontent.com/45202083/54495268-b8198600-48e2-11e9-954a-1a81d57591fa.jpg)
+![Hwa](https://user-images.githubusercontent.com/45202083/54495269-b8198600-48e2-11e9-9591-c0f0a2d0edc3.jpg)
+![Joe](https://user-images.githubusercontent.com/45202083/54495270-b8198600-48e2-11e9-8fb6-bd325220da94.jpg)
+![Michael](https://user-images.githubusercontent.com/45202083/54495271-b8b21c80-48e2-11e9-85fe-eaefed37a01b.jpg)
+![Terry](https://user-images.githubusercontent.com/45202083/54495287-bcde3a00-48e2-11e9-978d-20f72dd5a44b.jpg)
+![Tung Fu](https://user-images.githubusercontent.com/45202083/54495288-bd76d080-48e2-11e9-934d-4b934410f695.jpg)
+![Andy](https://user-images.githubusercontent.com/45202083/54495289-bd76d080-48e2-11e9-8523-05b76533080d.jpg)
+![Rayden](https://user-images.githubusercontent.com/45202083/54495282-bb147680-48e2-11e9-9472-5016e2a435f7.jpg)
+![Richard](https://user-images.githubusercontent.com/45202083/54495283-bbad0d00-48e2-11e9-8920-7981a79a14a0.jpg)
 
 And this is a piece of the concept art for the game:
+![Sketches](https://user-images.githubusercontent.com/45202083/54495285-bc45a380-48e2-11e9-9f23-ed32c8d9c450.jpg)
 
 Due to the feel of the game and the individual style of the artist, the characters feel like taken from a comic book, which also translated in the actual mood of the game. Also, it is clear that certain characters are meant to be western and others eastern only by their outfits and concept design and the instances of Japanese and USA references mixing are quite evident.
 
