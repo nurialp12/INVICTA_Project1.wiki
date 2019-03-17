@@ -63,6 +63,8 @@ Notice that there are pictures, spritesheets, etc. that we have taken from the N
 
 [Mortal Kombat](https://www.gog.com/game/mortal_kombat_123)
 
+[SNK](https://es.m.wikipedia.org/wiki/Archivo:SNK_logo.svg)
+
 [Fatal Fury: Neo Geo's Version](https://en.wikipedia.org/wiki/SNK_Arcade_Classics_Vol._1)
 
 [Fatal Fury: PlayStation 2's Version](https://www.playstation.com/es-sv/games/aca-neogeo-fatal-fury-ps4/)
