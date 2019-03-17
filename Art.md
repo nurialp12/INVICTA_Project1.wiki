@@ -3,7 +3,7 @@
 
 Fatal Fury, as most of the arcade games of its time, uses a pixel art based art style. It mixes influences from eastern and western culture, which is pretty obvious when you compare the characters’ designs and their respective environments. This being said, the entire art of the game also has resemblances with 80s comic books’ art style with an urban flavour to it.
 This is a very interesting mix of inspiration sources that makes sense considering SNK is based in Japan and the occidentalization the country is still going through. One could also argue that this game’s style takes a lot from its predecessor in the genre: Street Fighter, which also takes influence from urban western and classical eastern style.
-As proof of its clear inspiration from comic books, there is even a promotional prologue of the game by the concept artist Shinkiro.
+As proof of its clear inspiration from comic books, there is even a promotional prologue of the game by the concept artist [Shinkiro](https://es.wikipedia.org/wiki/Shinkiro).
 
 ### Concept Art
 #### Covers
