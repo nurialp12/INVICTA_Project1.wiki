@@ -60,7 +60,7 @@ _Player select, where you can choose between the 3 characters mentioned above._
 
 | Andy Bogard | Terry Bogard | Joe Higashi |
 |:-----------:|:------------:|:-----------:|
-| ![Andy Bogard](https://user-images.githubusercontent.com/45202050/54489643-b635cf80-48ae-11e9-94cb-0e9bc85469b1.png) | ![Terry Bogard](https://user-images.githubusercontent.com/45202050/54489647-c3eb5500-48ae-11e9-8abb-6fef2992f090.png) | ![Joe Higashi](https://user-images.githubusercontent.com/45202050/54489645-bd5cdd80-48ae-11e9-9a8a-0ac8778e6fbd.png) |
+| ![Portrait_FF_Andy](https://user-images.githubusercontent.com/45202050/54491425-cc4b8c00-48be-11e9-9c9b-8e791a76e264.png) | ![Portrait_FF_Terry](https://user-images.githubusercontent.com/45202050/54491435-ce154f80-48be-11e9-959a-e1bcec92649a.png) | ![Portrait_FF_Joe](https://user-images.githubusercontent.com/45202050/54491431-cd7cb900-48be-11e9-9e1a-a5697e786ad7.png) |
 
 
 
@@ -68,13 +68,13 @@ The player has to play against 7 enemies before playing against the boss. You ca
 
 | Enemy | Stage | Collision Layout |
 |:-----------:|:------------:|:-----------:|
-| Richard Meyer | 
-| Tung Fu Rue |
-| Duck King |
-| Michael Max
-| Hwa Jai |
-| Raiden |
-| Billy Kane |
+| Richard Meyer  ![Portrait_FF_Richard](https://user-images.githubusercontent.com/45202050/54491434-ce154f80-48be-11e9-8c1c-e90ddc7a8763.png) | Pao Pao Cafe |
+| Tung Fu Rue  ![Portrait_FF_Tung](https://user-images.githubusercontent.com/45202050/54491436-ceade600-48be-11e9-8af8-ac8503eab87b.png) | Sound Beach |
+| Duck King  ![Portrait_FF_Duck_King](https://user-images.githubusercontent.com/45202050/54491427-cce42280-48be-11e9-81ac-a7e7081ca25b.png) | The West Subway |
+| Michael Max  ![Portrait_FF_Michael](https://user-images.githubusercontent.com/45202050/54491432-ce154f80-48be-11e9-89bd-62680e843f8c.png) | Howard Arena |
+| Hwa Jai  ![Portrait_FF_Hwa](https://user-images.githubusercontent.com/45202050/54491429-cd7cb900-48be-11e9-8e7e-545516705e46.png) | Happy Park |
+| Raiden  ![Portrait_FF_Raiden](https://user-images.githubusercontent.com/45202050/54491433-ce154f80-48be-11e9-8910-af78117e2319.png) | Dream Amusement Park |
+| Billy Kane  ![Portrait_FF_Billy](https://user-images.githubusercontent.com/45202050/54491426-cce42280-48be-11e9-9505-faa02330fd57.png) | Southtown Village |
 
 
 *In-game, both Myer and Meyer are used.
@@ -84,7 +84,7 @@ The player has to play against 7 enemies before playing against the boss. You ca
 
 | Boss | Stage | Collision Layout |
 |:-----------:|:------------:|:-----------:|
-| Geese Howard ![Geese Howard](https://user-images.githubusercontent.com/45202050/54489783-432d5880-48b0-11e9-8e5e-2c5eb51851e0.png) | 
+| Geese Howard    ![Portrait_FF_Geese](https://user-images.githubusercontent.com/45202050/54491428-cd7cb900-48be-11e9-91dd-6a673e214b9d.png) | Geese's Building |
 
 ## Gameplay
 
@@ -140,14 +140,14 @@ It’s the most difficult, especially since combos don’t work well on him. He 
 
 First we are going to describe the hardware’s input (control panel of the Neo Geo Arcade) used to play with:
 
-# Control panel of the Neo Geo Arcade
+![2832457721_de79766d20_b](https://user-images.githubusercontent.com/45202050/54491525-804d1700-48bf-11e9-9bb8-31a6f141e46e.jpg)
 
 You have two different control panels, so two people can play at the same time against each other or one player can compete against the computer. Each control panel has a 8-way joystick and 4 buttons: A - red, B - yellow, C - green and D - blue. In addition, you have buttons to select the mode and do other actions outside of the game, but we are going to focus on the control panel.
 
 The joystick works as follows:
 
 
-# JOYSTICK CONTROLS IMAGE
+![Joystick](https://user-images.githubusercontent.com/45202050/54491527-83e09e00-48bf-11e9-817c-62cdfcc562cb.PNG)
 
 The game itself doesn’t use the D button. The other three are A  ![Arcade-NeoGeo-A](https://user-images.githubusercontent.com/45202050/54490462-3c094900-48b6-11e9-966b-26603af4d401.png)  ![Arcade-Button-APunch](https://user-images.githubusercontent.com/45202050/54490459-3b70b280-48b6-11e9-8c1f-d204488b07fd.png)  to punch, B  ![Arcade-NeoGeo-B](https://user-images.githubusercontent.com/45202050/54490463-3c094900-48b6-11e9-8aa8-30b53a59fff4.png)  ![Arcade-Button-BKick](https://user-images.githubusercontent.com/45202050/54490460-3b70b280-48b6-11e9-8125-5afa9ac092c1.png)  to kick and C  ![Arcade-NeoGeo-C](https://user-images.githubusercontent.com/45202050/54490464-3c094900-48b6-11e9-9723-97b42f4938fb.png)  to throw (while holding either back or forward and if you are close to your opponent, they are unblockable). The other three white buttons are self-explanatory: 2 to select the players and the third one to select the game.
 
@@ -197,7 +197,7 @@ In other consoles (other versions), the enemies are playable in the multiplayer 
 
 With these special attacks, the enemy takes always damage, even when blocked (“tick damage”) they remove a single hit point of the health bar. However, if you miss, there is a pause afterwards, leaving you vulnerable.
 
-It also exist a desperation move: after the player has lost a certain amount of life, the bar will start flashing, which will allow a desperation move, which inflicts a large amount of damage after a complicated input pattern.
+It also exists a desperation move: after the player has lost a certain amount of life, the bar will start flashing, which will allow a desperation move, which inflicts a large amount of damage after a complicated input pattern.
 
 
 
