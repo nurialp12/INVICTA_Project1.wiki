@@ -13,10 +13,9 @@
 Upon entering the game, the first thing you see is the NEO-GEO logo and the model of the machine playing it opening the Intro video, which will be played on a loop until a coin is inserted. You can go to the video by clicking on the Image
 bellow:
 
-jic: https://www.youtube.com/watch?v=EdcM2x3tSDQ&t=64s
 
 [![Neo Geo](https://user-images.githubusercontent.com/45202069/54490964-e1262080-48ba-11e9-9417-95b7d2374868.png)
-](https://www.youtube.com/watch?v=EdcM2x3tSDQ&t=64s)
+](https://youtu.be/EdcM2x3tSDQ)
 
 
 The rest of the video consists of a short animation before the Main Menu, followed by a brief demonstration of the gameplay and the Top Scores:
