@@ -27,7 +27,7 @@ In the nineties a lot of this type of games were released and Fatal Fury was one
 
 ![](https://www.destructoid.com//ul/482311-aof2.jpg)
 
-+ [**Mortal Kombat**](https://en.wikipedia.org/wiki/Mortal_Kombat_(1992_video_game)) was released by [Midway](https://en.wikipedia.org/wiki/Midway_Games) the same year as Fatal Fury (1992). Both games have lots of sequels but Mortal Kombat has become a more famous franchise compared to Fatal Fury.
++ [**Mortal Kombat**](https://en.wikipedia.org/wiki/Mortal_Kombat_(1992_video_game)) was released by [Midway](https://en.wikipedia.org/wiki/Midway_Games) in 1992 (a year after Fatal Fury. Both games have lots of sequels but Mortal Kombat has become a more famous franchise compared to Fatal Fury.
 
 ![](https://images.gog.com/afa3762f2882f50d6d9fac5127e7714db86084b9a5b98ed9e57c4ab42c50d907.jpg?_ga=2.268047114.501942236.1552845575-1783248288.1552845575)
 
